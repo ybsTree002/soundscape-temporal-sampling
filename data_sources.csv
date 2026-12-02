@@ -1,0 +1,17 @@
+﻿Figure/table,Content,Package data or note,Code entry
+Figure 1,Reconstruction tasks and paired qualification,Analytic schematic; no observational inputs,scripts/figure_1_workflow.py
+Figure 2,Median task errors,results/machine/station_revision/station_task_summary_main.csv,scripts/plot_station_revision.py
+Figure 3,Paired task errors,results/machine/station_revision/station_paired_counts.csv,scripts/plot_station_revision.py
+Figure 4,Single-site reconstruction example,results/machine/figure4_plot_matrices.npz,scripts/figure_s4_reconstruction.py
+Figure 5,Task pass rates,results/machine/station_revision/station_task_summary_main.csv,scripts/plot_station_revision.py
+Table 1,Table 1. Four within-slot spectral targets and their relative spectra.,results/tables/main_1.csv,scripts/spectral_core.py
+Table 2,"Table 2. Complete qualifying K sets by site, target and task.",results/tables/main_2.csv ; results/machine/station_revision/station_qualifying_sets_main.csv ; results/machine/station_revision/station_set_stability.csv,scripts/analyze_station_revision.py
+Table 3,Table 3. Single-task minima and complete joint qualifying sets for the normalized mean.,results/tables/main_3.csv ; results/machine/station_revision/station_qualifying_sets_main.csv ; results/machine/station_revision/unit_mean_joint_counts.csv ; results/machine/station_revision/station_joint_qualifying_sets.csv,scripts/analyze_joint_stability.py
+Table S1,Table S1. Full-sample baseline distances by site and spectral target.,results/tables/S1.csv ; results/machine/station_revision/station_reference_distances.csv,scripts/analyze_station_revision.py
+Table S2A,"Table S2A. Paired task pass counts at K=10, 15 and 21.",results/tables/S2A.csv ; results/machine/station_revision/unit_mean_joint_counts.csv,scripts/analyze_joint_stability.py
+Table S2B,Table S2B. Joint pass counts within the intersection of the two single-task qualifying sets.,results/tables/S2B.csv ; results/machine/station_revision/unit_mean_joint_counts.csv,scripts/analyze_joint_stability.py
+Table S3,Table S3. Paired task pass counts for nine tolerance combinations at K=10.,results/tables/S3.csv ; results/machine/station_revision/unit_mean_K10_tolerance_sensitivity.csv,scripts/analyze_station_revision.py
+Table S4A,Table S4A. Single-task qualifying sets in the main and three independent batches.,results/tables/S4A.csv ; results/machine/station_revision/station_set_stability.csv,scripts/analyze_station_revision.py
+Table S4B,Table S4B. Joint qualifying sets for the normalized mean in four batches.,results/tables/S4B.csv ; results/machine/station_revision/station_joint_qualifying_sets.csv ; results/machine/station_revision/joint_stability_summary.json,scripts/analyze_joint_stability.py
+Table S5,Table S5. Median window-specific reconstruction errors at K=10.,results/tables/S5.csv ; results/machine/station_revision/station_window_error_summary_main.csv,scripts/analyze_station_revision.py
+Figure S1,Site locations,Site coordinates and map source layers not included,Not reproducible from this package

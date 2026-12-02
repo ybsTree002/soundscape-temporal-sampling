@@ -1,0 +1,41 @@
+﻿Spectral target,Task,Site,Main analysis,Independent batch 1,Independent batch 2,Independent batch 3
+Original-scale median,Distance reconstruction,4-3,{7—21},{7—21},{7—21},{7—21}
+Original-scale median,Diel structure reconstruction,4-3,{8—21},{8—21},{8—21},{8—21}
+Original-scale median,Distance reconstruction,5-1,-,-,-,-
+Original-scale median,Diel structure reconstruction,5-1,{18—21},{18—21},{18—21},{18—21}
+Original-scale median,Distance reconstruction,6-5,{21},{21},{21},{21}
+Original-scale median,Diel structure reconstruction,6-5,{16—21},{16—21},{16—21},{16—21}
+Original-scale median,Distance reconstruction,6-8,{16—21},{16—21},{16—21},{16—21}
+Original-scale median,Diel structure reconstruction,6-8,{18—21},{18—21},{18—21},{18—21}
+Original-scale median,Distance reconstruction,7-3,{10—21},{10—21},{9—21},{9—21}
+Original-scale median,Diel structure reconstruction,7-3,{9—21},{10—21},{9—21},{9—21}
+Original-scale mean,Distance reconstruction,4-3,{15—21},{16—21},{17—21},{16—21}
+Original-scale mean,Diel structure reconstruction,4-3,{19—21},{19—21},{19—21},{19—21}
+Original-scale mean,Distance reconstruction,5-1,-,-,-,-
+Original-scale mean,Diel structure reconstruction,5-1,-,-,-,-
+Original-scale mean,Distance reconstruction,6-5,-,-,-,-
+Original-scale mean,Diel structure reconstruction,6-5,{18—21},{18—21},{18—21},{19—21}
+Original-scale mean,Distance reconstruction,6-8,-,-,-,-
+Original-scale mean,Diel structure reconstruction,6-8,-,-,-,-
+Original-scale mean,Distance reconstruction,7-3,{20—21},{20—21},{20—21},{20—21}
+Original-scale mean,Diel structure reconstruction,7-3,{15—21},{14—21},{14—21},{14—21}
+Normalized median,Distance reconstruction,4-3,{8—21},{6—21},"{6,8—21}",{7—21}
+Normalized median,Diel structure reconstruction,4-3,{7—21},{7—21},{7—21},{7—21}
+Normalized median,Distance reconstruction,5-1,-,-,-,-
+Normalized median,Diel structure reconstruction,5-1,{18—21},{17—21},{18—21},{18—21}
+Normalized median,Distance reconstruction,6-5,{20—21},{21},{20—21},{20—21}
+Normalized median,Diel structure reconstruction,6-5,{14—21},{14—21},{15—21},{14—21}
+Normalized median,Distance reconstruction,6-8,{16—21},{16—21},{15—21},{16—21}
+Normalized median,Diel structure reconstruction,6-8,{16—21},{16—21},{16—21},{16—21}
+Normalized median,Distance reconstruction,7-3,{10—21},{10—21},{10—21},{10—21}
+Normalized median,Diel structure reconstruction,7-3,{8—21},{8—21},{8—21},{8—21}
+Normalized mean,Distance reconstruction,4-3,{7—21},{8—21},{7—21},{8—21}
+Normalized mean,Diel structure reconstruction,4-3,{16—21},{15—21},{15—21},{15—21}
+Normalized mean,Distance reconstruction,5-1,{16—21},{16—21},{16—21},{17—21}
+Normalized mean,Diel structure reconstruction,5-1,{16—21},{16—21},{16—21},{16—21}
+Normalized mean,Distance reconstruction,6-5,{16—21},{16—21},{16—21},{16—21}
+Normalized mean,Diel structure reconstruction,6-5,{11—21},{11—21},{11—21},{11—21}
+Normalized mean,Distance reconstruction,6-8,{14—21},{14—21},{14—21},{14—21}
+Normalized mean,Diel structure reconstruction,6-8,{18—21},{17—21},{17—21},{18—21}
+Normalized mean,Distance reconstruction,7-3,{9—21},{9—21},{10—21},{9—21}
+Normalized mean,Diel structure reconstruction,7-3,{12—21},{12—21},{13—21},{12—21}

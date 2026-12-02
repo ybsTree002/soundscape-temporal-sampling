@@ -1,0 +1,21 @@
+﻿Site,Spectral target,Median July error,Median December error
+4-3,Original-scale median,0.072136,0.033077
+4-3,Original-scale mean,0.140459,0.074872
+4-3,Normalized median,0.068344,0.032848
+4-3,Normalized mean,0.114963,0.035066
+5-1,Original-scale median,0.122470,0.101505
+5-1,Original-scale mean,0.200017,0.284089
+5-1,Normalized median,0.117104,0.095196
+5-1,Normalized mean,0.128625,0.055892
+6-5,Original-scale median,0.092952,0.016331
+6-5,Original-scale mean,0.135670,0.034266
+6-5,Normalized median,0.081804,0.017127
+6-5,Normalized mean,0.088644,0.019322
+6-8,Original-scale median,0.127938,0.019734
+6-8,Original-scale mean,0.195738,0.091648
+6-8,Normalized median,0.113515,0.018793
+6-8,Normalized mean,0.135702,0.036580
+7-3,Original-scale median,0.080589,0.048312
+7-3,Original-scale mean,0.108353,0.076811
+7-3,Normalized median,0.074038,0.046306
+7-3,Normalized mean,0.097378,0.039336

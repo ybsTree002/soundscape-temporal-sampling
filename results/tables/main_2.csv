@@ -1,0 +1,21 @@
+﻿Site,Spectral target,Qualifying K: distance reconstruction,Qualifying K: diel structure reconstruction
+4-3,Original-scale median,{7—21},{8—21}
+4-3,Original-scale mean,{15—21}*,{19—21}
+4-3,Normalized median,{8—21}*,{7—21}
+4-3,Normalized mean,{7—21}*,{16—21}*
+5-1,Original-scale median,-,{18—21}
+5-1,Original-scale mean,-,-
+5-1,Normalized median,-,{18—21}*
+5-1,Normalized mean,{16—21}*,{16—21}
+6-5,Original-scale median,{21},{16—21}
+6-5,Original-scale mean,-,{18—21}*
+6-5,Normalized median,{20—21}*,{14—21}*
+6-5,Normalized mean,{16—21},{11—21}
+6-8,Original-scale median,{16—21},{18—21}
+6-8,Original-scale mean,-,-
+6-8,Normalized median,{16—21}*,{16—21}
+6-8,Normalized mean,{14—21},{18—21}*
+7-3,Original-scale median,{10—21}*,{9—21}*
+7-3,Original-scale mean,{20—21},{15—21}*
+7-3,Normalized median,{10—21},{8—21}
+7-3,Normalized mean,{9—21}*,{12—21}*

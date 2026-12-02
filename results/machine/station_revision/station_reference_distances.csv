@@ -1,0 +1,21 @@
+﻿operator,site,D_reference,operator_label
+coordinatewise_arithmetic_mean,4-3,0.62899138707465951,Original-scale mean
+coordinatewise_arithmetic_mean,5-1,1.0090796599879504,Original-scale mean
+coordinatewise_arithmetic_mean,6-5,0.74173564922203294,Original-scale mean
+coordinatewise_arithmetic_mean,6-8,0.59950361158510768,Original-scale mean
+coordinatewise_arithmetic_mean,7-3,0.57330254949955251,Original-scale mean
+coordinatewise_median,4-3,0.61576958326554132,Original-scale median
+coordinatewise_median,5-1,0.620460029100532,Original-scale median
+coordinatewise_median,6-5,0.57799328180577203,Original-scale median
+coordinatewise_median,6-8,0.49626649643471582,Original-scale median
+coordinatewise_median,7-3,0.5138229172040274,Original-scale median
+unit_sum_arithmetic_mean,4-3,0.59941200731682476,Normalized mean
+unit_sum_arithmetic_mean,5-1,0.70245007038019769,Normalized mean
+unit_sum_arithmetic_mean,6-5,0.5870658036730747,Normalized mean
+unit_sum_arithmetic_mean,6-8,0.51386084788256847,Normalized mean
+unit_sum_arithmetic_mean,7-3,0.52498064491894858,Normalized mean
+unit_sum_coordinatewise_median,4-3,0.60168066097111961,Normalized median
+unit_sum_coordinatewise_median,5-1,0.60588463661997782,Normalized median
+unit_sum_coordinatewise_median,6-5,0.57270103534424921,Normalized median
+unit_sum_coordinatewise_median,6-8,0.47977589245754471,Normalized median
+unit_sum_coordinatewise_median,7-3,0.49956904459002555,Normalized median

@@ -1,0 +1,26 @@
+{
+  "site": "4-3",
+  "operator": "unit_sum_arithmetic_mean",
+  "replicate_id": 1,
+  "K": 10,
+  "metrics": {
+    "E_July": 0.11771676645431232,
+    "E_December": 0.036182810448781376,
+    "D_sparse": 0.6007007650978052,
+    "D_reference": 0.5994120073168248,
+    "D_signed_deviation": 0.0012887577809804762,
+    "D_absolute_deviation": 0.0012887577809804762
+  },
+  "shared_surface_scale": [
+    -4.5,
+    4.5
+  ],
+  "shared_error_scale": [
+    -1.5,
+    1.5
+  ],
+  "canvas_inches": [
+    7.2,
+    5.0
+  ]
+}

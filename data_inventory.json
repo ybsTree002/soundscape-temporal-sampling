@@ -1,0 +1,1190 @@
+{
+  "data/candidate_availability.csv.gz": {
+    "columns": [
+      "window_id",
+      "site",
+      "date",
+      "slot_index",
+      "sample_offset_minutes",
+      "availability_status",
+      "missing_reason",
+      "start_offset_error_seconds"
+    ]
+  },
+  "data/common_positions.csv": {
+    "columns": [
+      "site",
+      "slot_index",
+      "common_minute_offsets",
+      "n_common_minutes"
+    ]
+  },
+  "data/frozen_spectra.npz": {
+    "arrays": {
+      "psd": {
+        "shape": [
+          5,
+          10,
+          48,
+          30,
+          64
+        ],
+        "dtype": "float64"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "dates": {
+        "shape": [
+          10
+        ],
+        "dtype": "<U10"
+      },
+      "slots": {
+        "shape": [
+          48
+        ],
+        "dtype": "int64"
+      },
+      "offsets_minutes": {
+        "shape": [
+          30
+        ],
+        "dtype": "int64"
+      },
+      "common_mask": {
+        "shape": [
+          5,
+          48,
+          30
+        ],
+        "dtype": "bool"
+      },
+      "band_edges_hz": {
+        "shape": [
+          65
+        ],
+        "dtype": "float64"
+      },
+      "band_centers_hz": {
+        "shape": [
+          64
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  "data/random_schedules.npz": {
+    "arrays": {
+      "schedule_offsets": {
+        "shape": [
+          1000,
+          5,
+          48,
+          10
+        ],
+        "dtype": "int8"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "slots": {
+        "shape": [
+          48
+        ],
+        "dtype": "int64"
+      },
+      "replicate_id": {
+        "shape": [
+          1000
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  "data/random_schedules_extended.npz": {
+    "arrays": {
+      "schedule_offsets": {
+        "shape": [
+          1000,
+          5,
+          48,
+          30
+        ],
+        "dtype": "int8"
+      },
+      "candidate_counts": {
+        "shape": [
+          5,
+          48
+        ],
+        "dtype": "int64"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "extension_seed": {
+        "shape": [],
+        "dtype": "int64"
+      }
+    }
+  },
+  "data/recordings.csv": {
+    "columns": [
+      "window_id",
+      "site",
+      "season_window",
+      "date",
+      "slot_index",
+      "sample_offset_minutes",
+      "civil_datetime",
+      "actual_start_datetime",
+      "start_offset_error_seconds",
+      "window_seconds",
+      "sample_rate",
+      "channels"
+    ]
+  },
+  "data_sources.csv": {
+    "columns": [
+      "Figure/table",
+      "Content",
+      "Package data or note",
+      "Code entry"
+    ]
+  },
+  "outputs/fixed_reference/fixed_reference_surfaces.npz": {
+    "arrays": {
+      "surfaces": {
+        "shape": [
+          4,
+          5,
+          2,
+          48,
+          64
+        ],
+        "dtype": "float64"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "windows": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8"
+      },
+      "candidate_counts": {
+        "shape": [
+          5,
+          48
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  "outputs/fixed_reference/station_metrics.csv": {
+    "columns": [
+      "replicate_id",
+      "site",
+      "operator",
+      "K",
+      "E_July",
+      "E_December",
+      "D_sparse",
+      "D_reference",
+      "D_signed_deviation",
+      "D_absolute_deviation"
+    ]
+  },
+  "results/machine/dense_k/independent_1.npz": {
+    "arrays": {
+      "errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "window_errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "signed_distance": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5
+        ],
+        "dtype": "float64"
+      },
+      "K": {
+        "shape": [
+          21
+        ],
+        "dtype": "int64"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "tasks": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U13"
+      },
+      "windows": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8"
+      },
+      "replicate_id": {
+        "shape": [
+          1000
+        ],
+        "dtype": "int64"
+      },
+      "batch": {
+        "shape": [],
+        "dtype": "<U13"
+      }
+    }
+  },
+  "results/machine/dense_k/independent_2.npz": {
+    "arrays": {
+      "errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "window_errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "signed_distance": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5
+        ],
+        "dtype": "float64"
+      },
+      "K": {
+        "shape": [
+          21
+        ],
+        "dtype": "int64"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "tasks": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U13"
+      },
+      "windows": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8"
+      },
+      "replicate_id": {
+        "shape": [
+          1000
+        ],
+        "dtype": "int64"
+      },
+      "batch": {
+        "shape": [],
+        "dtype": "<U13"
+      }
+    }
+  },
+  "results/machine/dense_k/independent_3.npz": {
+    "arrays": {
+      "errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "window_errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "signed_distance": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5
+        ],
+        "dtype": "float64"
+      },
+      "K": {
+        "shape": [
+          21
+        ],
+        "dtype": "int64"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "tasks": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U13"
+      },
+      "windows": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8"
+      },
+      "replicate_id": {
+        "shape": [
+          1000
+        ],
+        "dtype": "int64"
+      },
+      "batch": {
+        "shape": [],
+        "dtype": "<U13"
+      }
+    }
+  },
+  "results/machine/dense_k/main.npz": {
+    "arrays": {
+      "errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "window_errors": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "signed_distance": {
+        "shape": [
+          1000,
+          4,
+          21,
+          5
+        ],
+        "dtype": "float64"
+      },
+      "K": {
+        "shape": [
+          21
+        ],
+        "dtype": "int64"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "tasks": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U13"
+      },
+      "windows": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8"
+      },
+      "replicate_id": {
+        "shape": [
+          1000
+        ],
+        "dtype": "int64"
+      },
+      "batch": {
+        "shape": [],
+        "dtype": "<U4"
+      }
+    }
+  },
+  "results/machine/sampling_decision/all_tolerance_thresholds.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "task",
+      "scope",
+      "site",
+      "K",
+      "n",
+      "required_count",
+      "tolerance_threshold",
+      "recording_count",
+      "retention_fraction"
+    ]
+  },
+  "results/machine/sampling_decision/arrangement_index.csv": {
+    "columns": [
+      "ensemble_id",
+      "arrangement_id",
+      "source_file",
+      "source_batch_index",
+      "source_arrangement_index",
+      "schedule_sha256"
+    ]
+  },
+  "results/machine/sampling_decision/candidate_recording_index.csv.gz": {
+    "columns": [
+      "window_id",
+      "site",
+      "season_window",
+      "date",
+      "slot_index",
+      "sample_offset_minutes",
+      "civil_datetime",
+      "actual_start_datetime",
+      "start_offset_error_seconds",
+      "window_seconds",
+      "sample_rate",
+      "channels",
+      "tensor_site_index",
+      "tensor_date_index",
+      "tensor_slot_index",
+      "tensor_minute_index"
+    ]
+  },
+  "results/machine/sampling_decision/illustrative_grid.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "task",
+      "scope",
+      "site",
+      "K",
+      "n",
+      "required_count",
+      "tolerance",
+      "pass_count",
+      "pass_fraction",
+      "qualifies"
+    ]
+  },
+  "results/machine/sampling_decision/station_metrics_independent_1.csv.gz": {
+    "columns": [
+      "ensemble_id",
+      "arrangement_id",
+      "operator",
+      "K",
+      "site",
+      "E_July",
+      "E_December",
+      "D_sparse",
+      "D_reference",
+      "D_signed_deviation",
+      "D_absolute_deviation",
+      "E_both_surfaces"
+    ]
+  },
+  "results/machine/sampling_decision/station_metrics_independent_2.csv.gz": {
+    "columns": [
+      "ensemble_id",
+      "arrangement_id",
+      "operator",
+      "K",
+      "site",
+      "E_July",
+      "E_December",
+      "D_sparse",
+      "D_reference",
+      "D_signed_deviation",
+      "D_absolute_deviation",
+      "E_both_surfaces"
+    ]
+  },
+  "results/machine/sampling_decision/station_metrics_independent_3.csv.gz": {
+    "columns": [
+      "ensemble_id",
+      "arrangement_id",
+      "operator",
+      "K",
+      "site",
+      "E_July",
+      "E_December",
+      "D_sparse",
+      "D_reference",
+      "D_signed_deviation",
+      "D_absolute_deviation",
+      "E_both_surfaces"
+    ]
+  },
+  "results/machine/sampling_decision/station_metrics_main_saved_1000.csv.gz": {
+    "columns": [
+      "ensemble_id",
+      "arrangement_id",
+      "operator",
+      "K",
+      "site",
+      "E_July",
+      "E_December",
+      "D_sparse",
+      "D_reference",
+      "D_signed_deviation",
+      "D_absolute_deviation",
+      "E_both_surfaces"
+    ]
+  },
+  "results/machine/station_revision/station_batch_stability.csv": {
+    "columns": [
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "K",
+      "tolerance",
+      "main_saved_1000_pass_count",
+      "independent_1_pass_count",
+      "independent_2_pass_count",
+      "independent_3_pass_count",
+      "all_four_qualification_agree",
+      "independent_qualification_agreement_with_main",
+      "pass_fraction_min",
+      "pass_fraction_max"
+    ]
+  },
+  "results/machine/station_revision/station_closest_candidate_batch_counts.csv": {
+    "columns": [
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "K",
+      "tolerance",
+      "main_saved_1000_pass_count",
+      "independent_1_pass_count",
+      "independent_2_pass_count",
+      "independent_3_pass_count",
+      "all_four_qualification_agree",
+      "independent_qualification_agreement_with_main",
+      "pass_fraction_min",
+      "pass_fraction_max",
+      "main_tolerance_threshold_950",
+      "main_signed_tolerance_margin"
+    ]
+  },
+  "results/machine/station_revision/station_joint_qualifying_sets.csv": {
+    "columns": [
+      "batch",
+      "operator",
+      "site",
+      "qualified_K",
+      "min_qualified_K",
+      "min_joint_pass_count",
+      "single_distance_qualified_K",
+      "single_surface_qualified_K",
+      "single_intersection_min_K",
+      "joint_count_at_single_intersection_min"
+    ]
+  },
+  "results/machine/station_revision/station_nonmonotonicity_checks.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "task",
+      "site",
+      "K_from",
+      "K_to",
+      "median_from",
+      "median_to",
+      "median_increases",
+      "threshold_from",
+      "threshold_to",
+      "threshold_increases",
+      "pass_count_from",
+      "pass_count_to",
+      "qualification_reversal"
+    ]
+  },
+  "results/machine/station_revision/station_paired_counts.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "distance_tolerance",
+      "surface_tolerance",
+      "distance_pass_count",
+      "surface_pass_count",
+      "both",
+      "distance_only",
+      "surface_only",
+      "neither"
+    ]
+  },
+  "results/machine/station_revision/station_paired_tolerance_sweep_main.csv.gz": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "distance_tolerance",
+      "surface_tolerance",
+      "both",
+      "distance_only",
+      "surface_only",
+      "neither"
+    ]
+  },
+  "results/machine/station_revision/station_qualifying_sets_all_tolerances.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "tolerance",
+      "n",
+      "required_count",
+      "qualified_K",
+      "minimum_K",
+      "feasible",
+      "K_1_pass_count",
+      "K_2_pass_count",
+      "K_3_pass_count",
+      "K_4_pass_count",
+      "K_5_pass_count",
+      "K_6_pass_count",
+      "K_7_pass_count",
+      "K_8_pass_count",
+      "K_9_pass_count",
+      "K_10_pass_count",
+      "K_11_pass_count",
+      "K_12_pass_count",
+      "K_13_pass_count",
+      "K_14_pass_count",
+      "K_15_pass_count",
+      "K_16_pass_count",
+      "K_17_pass_count",
+      "K_18_pass_count",
+      "K_19_pass_count",
+      "K_20_pass_count",
+      "K_21_pass_count"
+    ]
+  },
+  "results/machine/station_revision/station_qualifying_sets_default.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "tolerance",
+      "n",
+      "required_count",
+      "qualified_K",
+      "minimum_K",
+      "feasible",
+      "K_1_pass_count",
+      "K_2_pass_count",
+      "K_3_pass_count",
+      "K_4_pass_count",
+      "K_5_pass_count",
+      "K_6_pass_count",
+      "K_7_pass_count",
+      "K_8_pass_count",
+      "K_9_pass_count",
+      "K_10_pass_count",
+      "K_11_pass_count",
+      "K_12_pass_count",
+      "K_13_pass_count",
+      "K_14_pass_count",
+      "K_15_pass_count",
+      "K_16_pass_count",
+      "K_17_pass_count",
+      "K_18_pass_count",
+      "K_19_pass_count",
+      "K_20_pass_count",
+      "K_21_pass_count"
+    ]
+  },
+  "results/machine/station_revision/station_qualifying_sets_main.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "tolerance",
+      "n",
+      "required_count",
+      "qualified_K",
+      "minimum_K",
+      "feasible",
+      "K_1_pass_count",
+      "K_2_pass_count",
+      "K_3_pass_count",
+      "K_4_pass_count",
+      "K_5_pass_count",
+      "K_6_pass_count",
+      "K_7_pass_count",
+      "K_8_pass_count",
+      "K_9_pass_count",
+      "K_10_pass_count",
+      "K_11_pass_count",
+      "K_12_pass_count",
+      "K_13_pass_count",
+      "K_14_pass_count",
+      "K_15_pass_count",
+      "K_16_pass_count",
+      "K_17_pass_count",
+      "K_18_pass_count",
+      "K_19_pass_count",
+      "K_20_pass_count",
+      "K_21_pass_count"
+    ]
+  },
+  "results/machine/station_revision/station_reference_distances.csv": {
+    "columns": [
+      "operator",
+      "site",
+      "D_reference",
+      "operator_label"
+    ]
+  },
+  "results/machine/station_revision/station_set_stability.csv": {
+    "columns": [
+      "operator",
+      "operator_label",
+      "task",
+      "site",
+      "tolerance",
+      "main_saved_1000_qualified_K",
+      "independent_1_qualified_K",
+      "independent_2_qualified_K",
+      "independent_3_qualified_K",
+      "main_saved_1000_minimum_K",
+      "independent_1_minimum_K",
+      "independent_2_minimum_K",
+      "independent_3_minimum_K",
+      "all_four_sets_agree",
+      "all_four_minima_agree"
+    ]
+  },
+  "results/machine/station_revision/station_task_summary.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "task",
+      "tolerance",
+      "required_count",
+      "pass_count",
+      "pass_fraction",
+      "qualifies",
+      "error_mean",
+      "error_min",
+      "error_p025",
+      "error_q25",
+      "error_median",
+      "error_q75",
+      "error_p975",
+      "error_max",
+      "tolerance_threshold_950"
+    ]
+  },
+  "results/machine/station_revision/station_task_summary_main.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "task",
+      "tolerance",
+      "required_count",
+      "pass_count",
+      "pass_fraction",
+      "qualifies",
+      "error_mean",
+      "error_min",
+      "error_p025",
+      "error_q25",
+      "error_median",
+      "error_q75",
+      "error_p975",
+      "error_max",
+      "tolerance_threshold_950"
+    ]
+  },
+  "results/machine/station_revision/station_tolerance_grid.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "task",
+      "tolerance",
+      "required_count",
+      "pass_count",
+      "pass_fraction",
+      "qualifies"
+    ]
+  },
+  "results/machine/station_revision/station_window_error_summary.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "window",
+      "error_mean",
+      "error_min",
+      "error_p025",
+      "error_q25",
+      "error_median",
+      "error_q75",
+      "error_p975",
+      "error_max",
+      "tolerance_threshold_950"
+    ]
+  },
+  "results/machine/station_revision/station_window_error_summary_main.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "window",
+      "error_mean",
+      "error_min",
+      "error_p025",
+      "error_q25",
+      "error_median",
+      "error_q75",
+      "error_p975",
+      "error_max",
+      "tolerance_threshold_950"
+    ]
+  },
+  "results/machine/station_revision/unit_mean_joint_counts.csv": {
+    "columns": [
+      "batch",
+      "operator",
+      "site",
+      "K",
+      "n",
+      "both_pass_count",
+      "distance_only_count",
+      "surface_only_count",
+      "neither_count",
+      "distance_pass_count",
+      "surface_pass_count",
+      "joint_pass_fraction",
+      "joint_qualifies"
+    ]
+  },
+  "results/machine/station_revision/unit_mean_K10_K15_K21_paired_counts_main.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "distance_tolerance",
+      "surface_tolerance",
+      "distance_pass_count",
+      "surface_pass_count",
+      "both",
+      "distance_only",
+      "surface_only",
+      "neither"
+    ]
+  },
+  "results/machine/station_revision/unit_mean_K10_paired_counts_main.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "distance_tolerance",
+      "surface_tolerance",
+      "distance_pass_count",
+      "surface_pass_count",
+      "both",
+      "distance_only",
+      "surface_only",
+      "neither"
+    ]
+  },
+  "results/machine/station_revision/unit_mean_K10_task_medians.csv": {
+    "columns": [
+      "site",
+      "distance_median",
+      "surface_median",
+      "July_median",
+      "December_median"
+    ]
+  },
+  "results/machine/station_revision/unit_mean_K10_tolerance_sensitivity.csv": {
+    "columns": [
+      "ensemble_id",
+      "operator",
+      "operator_label",
+      "site",
+      "K",
+      "n",
+      "distance_tolerance",
+      "surface_tolerance",
+      "both",
+      "distance_only",
+      "surface_only",
+      "neither"
+    ]
+  },
+  "results/machine/figure4_plot_matrices.npz": {
+    "arrays": {
+      "reference": {
+        "shape": [
+          2,
+          48,
+          64
+        ],
+        "dtype": "float64"
+      },
+      "sparse": {
+        "shape": [
+          2,
+          48,
+          64
+        ],
+        "dtype": "float64"
+      },
+      "error": {
+        "shape": [
+          2,
+          48,
+          64
+        ],
+        "dtype": "float64"
+      },
+      "selected_offsets_minutes": {
+        "shape": [
+          48,
+          10
+        ],
+        "dtype": "int8"
+      },
+      "time_edges_h": {
+        "shape": [
+          49
+        ],
+        "dtype": "float64"
+      },
+      "band_edges_hz": {
+        "shape": [
+          65
+        ],
+        "dtype": "float64"
+      },
+      "band_centers_hz": {
+        "shape": [
+          64
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  "results/machine/independent_schedule_stability.npz": {
+    "arrays": {
+      "schedule_offsets": {
+        "shape": [
+          3,
+          1000,
+          5,
+          48,
+          30
+        ],
+        "dtype": "int8"
+      },
+      "batches": {
+        "shape": [
+          3
+        ],
+        "dtype": "int64"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "candidate_counts": {
+        "shape": [
+          5,
+          48
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  "results/machine/station_error_stability.npz": {
+    "arrays": {
+      "errors": {
+        "shape": [
+          3,
+          1000,
+          4,
+          7,
+          5,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "batches": {
+        "shape": [
+          3
+        ],
+        "dtype": "int64"
+      },
+      "operators": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U30"
+      },
+      "K": {
+        "shape": [
+          7
+        ],
+        "dtype": "int64"
+      },
+      "sites": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U3"
+      },
+      "tasks": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U13"
+      }
+    }
+  }
+}

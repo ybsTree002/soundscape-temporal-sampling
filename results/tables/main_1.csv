@@ -1,0 +1,5 @@
+﻿Spectral target,Within-slot relative spectrum,Statistical interpretation
+Original-scale median,$C\left( {med}_{i}\mathbf{x}_{i} \right)$,"Coordinatewise median of original PSD vectors, followed by normalization"
+Original-scale mean,$C\left( n^{- 1}\sum_{i}^{}\mathbf{x}_{i} \right)$,Mean relative composition weighted by each clip's spectral sum
+Normalized median,$C\left( {med}_{i}\mathbf{p}_{i} \right)$,"Coordinatewise median of clip-level relative compositions, followed by normalization"
+Normalized mean,$n^{- 1}\sum_{i}^{}\mathbf{p}_{i}$,Equally weighted arithmetic mean of clip-level relative compositions
